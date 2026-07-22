@@ -23,8 +23,10 @@
 # 📋 Table of Contents
 
 * [📱 About UniHive](#-about-unihive)
+* [🎥 App Demo](#-app-demo)
 * [🎯 Core Objectives](#-core-objectives)
 * [✨ Key Features](#-key-features)
+* [📱 Application Screenshots](#-application-screenshots)
 * [🤖 AI-Powered Content Moderation](#-ai-powered-content-moderation)
 * [🏗️ Technology Stack](#️-technology-stack)
 * [🏛️ Application Architecture](#️-application-architecture)
@@ -72,6 +74,31 @@ Students can:
 
 UniHive also includes a server-side AI moderation architecture designed
 to help maintain a safer and more respectful community environment.
+
+---
+
+# 🎥 App Demo
+
+<table align="center">
+<tr>
+
+<td align="center">
+<b>Onboarding Demo</b><br><br>
+<img src="https://github.com/user-attachments/assets/ca137935-fe8d-4263-82b8-31de31e50b95" width="280" alt="Onboarding Demo">
+</td>
+
+<td align="center">
+<b>Admin Dashboard Demo</b><br><br>
+<img src="https://github.com/user-attachments/assets/501a3cd6-a740-4cb9-96a8-97af562490ff" width="280" alt="Admin Dashboard Demo">
+</td>
+
+<td align="center">
+<b>User Login & Chat Demo</b><br><br>
+<img src="https://github.com/user-attachments/assets/3ea332aa-d019-4c79-8e02-dfe40e088611" width="280" alt="User Login & Chat Demo">
+</td>
+
+</tr>
+</table>
 
 ---
 
@@ -255,6 +282,183 @@ The Admin Dashboard provides functionality for:
 
 The Admin Dashboard is intended for platform and community management
 and is separate from the normal student experience.
+
+---
+
+# 📱 Application Screenshots
+
+### 🚀 Onboarding
+
+<table align="center">
+<tr>
+
+<td align="center">
+<b>Onboarding – Screen 2</b><br><br>
+<img src="https://github.com/user-attachments/assets/0e0d042c-1c54-44bb-81a2-4eb054ad3703" width="300" alt="Onboarding Screen 2">
+</td>
+
+<td align="center">
+<b>Onboarding – Screen 3</b><br><br>
+<img src="https://github.com/user-attachments/assets/07c783a5-57de-42fc-844c-185eb208eb89" width="300" alt="Onboarding Screen 3">
+</td>
+
+<td align="center">
+<b>Onboarding – Screen 4</b><br><br>
+<img src="https://github.com/user-attachments/assets/7ec3ec33-114c-4d05-8e94-186645ae9e9a" width="300" alt="Onboarding Screen 4">
+</td>
+
+</tr>
+</table>
+
+---
+
+### 🔐 Authentication
+
+<table align="center">
+<tr>
+
+<td align="center">
+<b>Admin Login</b><br><br>
+<img src="https://github.com/user-attachments/assets/c810434d-01d1-409e-a870-c20718aac014" width="300" alt="Admin Login">
+</td>
+
+<td align="center">
+<b>User Login</b><br><br>
+<img src="https://github.com/user-attachments/assets/eec406cb-15da-4883-bedd-a799d998d28f" width="300" alt="Login Screen">
+</td>
+
+<td align="center">
+<b>User Sign Up</b><br><br>
+<img src="https://github.com/user-attachments/assets/909b35ed-92e5-4387-adb1-23eafb1a3303" width="300" alt="Sign Up">
+</td>
+
+</tr>
+</table>
+
+---
+
+### 🛠️ Admin Dashboard
+
+<table align="center">
+<tr>
+
+<td align="center">
+<b>Admin Dashboard</b><br><br>
+<img src="https://github.com/user-attachments/assets/22be6a52-acb7-4da6-adf5-dedd25a2c4b9" width="300" alt="Admin Dashboard">
+</td>
+
+<td align="center">
+<b>University Management</b><br><br>
+<img src="https://github.com/user-attachments/assets/2f6fca12-8970-47b1-835b-eacec927abbb" width="300" alt="University Management">
+</td>
+
+<td align="center">
+<b>Delete University</b><br><br>
+<img src="https://github.com/user-attachments/assets/961618ad-d31a-4d91-a694-ac585f4174eb" width="300" alt="Delete University">
+</td>
+
+</tr>
+</table>
+
+---
+
+### 🎓 Student Dashboard
+
+<table align="center">
+<tr>
+
+<td align="center">
+<b>First Message</b><br><br>
+<img src="https://github.com/user-attachments/assets/2d2abd2e-c2ac-4fab-bd5c-1582f2e59545" width="300" alt="First Message">
+</td>
+
+<td align="center">
+<b>Student Dashboard</b><br><br>
+<img src="https://github.com/user-attachments/assets/629b4a1d-88f2-46e7-a4ee-856132a5634c" width="300" alt="Student Dashboard">
+</td>
+
+<td align="center">
+<b>No Messages</b><br><br>
+<img src="https://github.com/user-attachments/assets/81b06bc7-8e20-4f93-bff2-fe0482f1b6ce" width="300" alt="No Messages">
+</td>
+
+</tr>
+</table>
+
+---
+
+### 📎 Media Sharing
+
+<table align="center">
+<tr>
+
+<td align="center">
+<b>Add Picture</b><br><br>
+<img src="https://github.com/user-attachments/assets/0ee5c06b-b6bb-464f-83ce-2ff6a95da48b" width="300" alt="Add Picture">
+</td>
+
+<td align="center">
+<b>Review Picture</b><br><br>
+<img src="https://github.com/user-attachments/assets/15919bb9-b9f7-44f2-a0f5-33c5d3ef972b" width="300" alt="Review Picture">
+</td>
+
+<td align="center">
+<b>Sending Audio</b><br><br>
+<img src="https://github.com/user-attachments/assets/cf1b8a0b-b18d-40f5-8c6c-5f9fd54364f1" width="300" alt="Sending Audio">
+</td>
+
+</tr>
+</table>
+
+---
+
+### 🛡️ AI Message Moderation
+
+<table align="center">
+<tr>
+
+<td align="center">
+<b>Message After Blocking</b><br><br>
+<img src="https://github.com/user-attachments/assets/b2183206-a125-4cc7-b97e-3a4a3a850f54" width="300" alt="Message After Blocking">
+</td>
+
+<td align="center">
+<b>Unethical Message Detection</b><br><br>
+<img src="https://github.com/user-attachments/assets/52a7f408-2e64-468b-ae46-ca888a1321bf" width="300" alt="Unethical Message">
+</td>
+
+<td align="center">
+<b>Blocked Message</b><br><br>
+<img src="https://github.com/user-attachments/assets/b5d9e5f8-cdd1-4486-a237-bcce9610d437" width="300" alt="Blocked Message">
+</td>
+
+</tr>
+</table>
+
+---
+
+### 👤 Profile & Settings
+
+<table align="center">
+<tr>
+
+<td align="center">
+<b>Logout</b><br><br>
+<img src="https://github.com/user-attachments/assets/6127da19-6787-4ddf-a479-14a81cc11953" width="300" alt="Logout">
+</td>
+
+<td align="center">
+<b>Profile Settings</b><br><br>
+<img src="https://github.com/user-attachments/assets/ce749722-8398-409a-a3d6-97b4fa2cd11a" width="300" alt="Profile Settings">
+</td>
+
+<td align="center">
+<b>Change Password</b><br><br>
+<img src="https://github.com/user-attachments/assets/e384d31a-49a8-41fb-ab25-6c42f5593da9" width="300" alt="Change Password">
+</td>
+
+</tr>
+</table>
 
 ---
 
