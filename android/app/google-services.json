@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "823911963602",
+    "project_id": "unihieve",
+    "storage_bucket": "unihieve.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:823911963602:android:439fd18dba2d60b776860b",
+        "android_client_info": {
+          "package_name": "com.example.uni_hieve"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLRh1ShBOFuxPrZp97YOmeFdHN4KxrX9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
