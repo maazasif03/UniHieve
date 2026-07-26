@@ -15,7 +15,7 @@
 <p align="center">
   UniHive is a university-focused community platform where students can
   join their university community, communicate with other students,
-  share updates, posters, images, and voice messages.
+  share updates, posters, images, and voice messages.Our app automatically blocks offensive comments.
 </p>
 
 ---
@@ -32,16 +32,13 @@
 * [🏛️ Application Architecture](#️-application-architecture)
 * [📂 Project Structure](#-project-structure)
 * [🔄 Data Flow](#-data-flow)
-* [🗄️ Firestore Data Structure](#️-firestore-data-structure)
 * [☁️ Media Storage Architecture](#️-media-storage-architecture)
 * [📱 Application Flow](#-application-flow)
 * [🎨 UI/UX Design](#-uiux-design)
 * [🔐 Security](#-security)
 * [⚙️ Installation & Setup](#️-installation--setup)
 * [🔒 GitHub Security](#-github-security)
-* [📸 Screenshots](#-screenshots)
 * [🚀 Current Progress](#-current-progress)
-* [🔮 Future Enhancements](#-future-enhancements)
 * [👨‍💻 Developer](#-developer)
 * [📄 License](#-license)
 
@@ -1000,119 +997,6 @@ store the video URL and associated metadata.
 
 ---
 
-# 🗄️ Firestore Data Structure
-
-UniHive uses Cloud Firestore to store structured application data.
-
-The main collections include:
-
-```text
-users/
-
-universities/
-
-communities/
-
-community_messages/
-
-private_chats/
-
-moderation_logs/
-
-user_strikes/
-
-reports/
-```
-
----
-
-## Users
-
-Stores application-specific user information.
-
-Typical information includes:
-
-```text
-userId
-fullName
-email
-profileImage
-universityId
-createdAt
-```
-
-Firebase Authentication manages the user's authentication account,
-while Firestore stores additional application-specific user data.
-
----
-
-## Universities
-
-Stores university community information.
-
-Typical fields include:
-
-```text
-name
-logo
-memberCount
-messageCount
-status
-createdAt
-```
-
----
-
-## Community Messages
-
-Stores text and media message metadata.
-
-Typical fields include:
-
-```text
-messageId
-senderId
-communityId
-messageType
-message
-mediaUrl
-timestamp
-```
-
----
-
-## Moderation Logs
-
-Stores AI moderation information.
-
-Typical fields include:
-
-```text
-userId
-messageId
-moderationResult
-category
-confidence
-reason
-timestamp
-```
-
----
-
-## User Strikes
-
-Stores moderation strike information for users who repeatedly
-violate community guidelines.
-
----
-
-## Reports
-
-Stores user-submitted reports for potentially inappropriate
-or problematic content.
-
----
-
 # ☁️ Media Storage Architecture
 
 UniHive uses **Cloudinary** for storing large media files.
@@ -1431,39 +1315,6 @@ or rotate the exposed credential.
 
 ---
 
-# 📸 Screenshots
-
-Add screenshots of the application here.
-
-Recommended screenshots include:
-
-* Splash Screen
-* Onboarding
-* Login
-* Signup
-* University Selection
-* Community Chat
-* Image / Poster Sharing
-* Voice Messages
-* User Profile
-* Admin Dashboard
-
-Example:
-
-```markdown
-## 📱 Application Screenshots
-
-| Splash | Onboarding | Login |
-|--------|------------|-------|
-| ![Splash](screenshots/splash.png) | ![Onboarding](screenshots/onboarding.png) | ![Login](screenshots/login.png) |
-
-| University Selection | Community Chat | Profile |
-|----------------------|----------------|---------|
-| ![University](screenshots/university.png) | ![Chat](screenshots/chat.png) | ![Profile](screenshots/profile.png) |
-```
-
----
-
 # 🚀 Current Progress
 
 The UniHive project currently includes the following major
@@ -1490,30 +1341,6 @@ application components and architecture:
 * [x] User profile module
 * [x] Admin dashboard module
 * [x] Node.js backend structure
-* [ ] AI-powered text moderation integration
-* [ ] Push notifications
-* [ ] Video sharing
-
----
-
-# 🔮 Future Enhancements
-
-Planned future improvements include:
-
-* 🎥 Video sharing
-* 📞 Voice and video calls
-* 🔔 Push notifications
-* 🌐 Explore other university communities
-* 📊 Advanced moderation analytics
-* 🚨 User reporting system
-* 📅 University event management
-* 🔎 Advanced university search
-* 👥 Private student chats
-* 🛡️ Advanced AI moderation analytics
-* 📱 Google Play Store deployment
-* 🚀 Production backend deployment
-* 📄 File and document sharing
-* 📊 Community polls and surveys
 
 ---
 
@@ -1521,9 +1348,8 @@ Planned future improvements include:
 
 ## Maaz
 
-Computer Science Student
-Flutter Developer
-Mobile Application Developer
+Computer Science Form Gift Uni
+Flutter Mobile Application Developer
 AI & Software Development Enthusiast
 
 ---
