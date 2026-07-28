@@ -5,7 +5,7 @@
 </p>
 
 <h3 align="center">
-  A Modern University Community Platform Built with Flutter
+  A Modern University Community Platform Built With Flutter
 </h3>
 
 <p align="center">
